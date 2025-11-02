@@ -5,7 +5,11 @@
 [![Node.js Version](https://img.shields.io/badge/node-%3E%3D18.0.0-brightgreen.svg)](https://nodejs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 
-> 🚀 一个功能强大的 MinIO 对象存储 MCP (Model Context Protocol) 服务器，为 AI 助手提供完整的对象存储操作能力。
+> 🚀 一个功能强大的 MinIO 对象存储 MCP (Model Context Protocol) 服务器,为 AI 助手提供完整的对象存储操作能力。
+
+<a href="https://glama.ai/mcp/servers/@pickstar-2002/minio-storage-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@pickstar-2002/minio-storage-mcp/badge" alt="MinIO Storage MCP server" />
+</a>
 
 ## ✨ 特性
 
@@ -15,13 +19,13 @@
 - 🔍 **高级功能** - 预签名 URL、批量操作、存储统计
 - 🛡️ **安全策略** - 存储桶策略管理
 - 🎯 **类型安全** - 完整的 TypeScript 支持
-- ⚡ **高性能** - 异步操作，支持大文件处理
+- ⚡ **高性能** - 异步操作,支持大文件处理
 
 ## 📦 安装
 
-### 作为 MCP 服务器使用（推荐）
+### 作为 MCP 服务器使用(推荐)
 
-在您的 AI 助手配置中添加以下配置：
+在您的 AI 助手配置中添加以下配置:
 
 ```json
 {
@@ -71,7 +75,7 @@ npx @pickstar-2002/minio-mcp@latest \
 
 ### 2. 在 Cursor 中使用
 
-在 `.cursorrules` 或 `cursor-settings.json` 中添加：
+在 `.cursorrules` 或 `cursor-settings.json` 中添加:
 
 ```json
 {
@@ -88,7 +92,7 @@ npx @pickstar-2002/minio-mcp@latest \
 
 ### 3. 在 Claude Desktop 中使用
 
-在 `claude_desktop_config.json` 中添加：
+在 `claude_desktop_config.json` 中添加:
 
 ```json
 {
@@ -226,7 +230,7 @@ npm run format
 
 ## 🤝 贡献
 
-欢迎贡献代码！请遵循以下步骤：
+欢迎贡献代码!请遵循以下步骤:
 
 1. Fork 本仓库
 2. 创建特性分支 (`git checkout -b feature/AmazingFeature`)
@@ -240,7 +244,7 @@ npm run format
 
 ## 🆘 支持
 
-如果您遇到问题或有任何疑问，请：
+如果您遇到问题或有任何疑问,请:
 
 - 📝 [提交 Issue](https://github.com/pickstar-2002/minio-mcp/issues)
 - 💬 参与 [Discussions](https://github.com/pickstar-2002/minio-mcp/discussions)
@@ -256,4 +260,4 @@ npm run format
 
 **微信: pickstar_loveXX**
 
-⭐ 如果这个项目对您有帮助，请给我们一个 Star！
+⭐ 如果这个项目对您有帮助,请给我们一个 Star!
